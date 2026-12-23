@@ -168,7 +168,7 @@ by specifying the permissions policy in an HTTP response header:
 
 <div class="example">
 ```http
-Permissions-Policy: idle-detection 'none'
+Permissions-Policy: idle-detection=()
 ```
 </div>
 

@@ -206,12 +206,12 @@ in the following table:
     <th>Description (non-normative)</th>
   </tr>
   <tr>
-    <td><dfn>\[[state]]</dfn></th>
+    <td><dfn>\[[state]]</dfn></td>
     <td>`"stopped"`</td>
     <td>Tracks the active state of the {{IdleDetector}}</td>
   </tr>
   <tr>
-    <td><dfn>\[[threshold]]</dfn></th>
+    <td><dfn>\[[threshold]]</dfn></td>
     <td>`undefined`</td>
     <td>The configured idle detection threshold</td>
   </tr>
